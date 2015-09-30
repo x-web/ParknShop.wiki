@@ -1,1 +1,1 @@
-Welcome to the ParknShop wiki!
+PARKnSHOP.com Online Mall
