@@ -43,19 +43,19 @@ The **PARKnSHOP.com Online Mall** application income
   * Conditional Search
   * Sorted By Price/Sales Volume
 
-* Register
+* Register [Done]
   * Name
   * Telephone
   * Address
 
 ### Mall Administrator
-* Manage Shop Owner
+* Manage Shop Owner [Done]
   * Approve OR Reject New Shop Owner request
   * Search Shop Owner
   * Blacklist Shop Owner
   * Delete Shop Owner
 
-* Manage Customer
+* Manage Customer [Done]
   * Search Customer
   * Blacklist Customer
   * Delete Customer
@@ -64,7 +64,7 @@ The **PARKnSHOP.com Online Mall** application income
   * Filter by Condition
   * Daily/Weekly/Monthly/Yearly
 
-* Manage Commission
+* Manage Commission [Done]
   * Modify Commission Rates
 
 * Manage Advertisement
@@ -72,10 +72,10 @@ The **PARKnSHOP.com Online Mall** application income
   * Top 10 Stores of each kind
   * Auto-adverting
 
-* Login
+* Login [Done]
   * Login/Logout
 
-* Backup
+* Backup [Done]
   * Backup/Restore
 
 * Calculate PnP Income
@@ -111,13 +111,13 @@ The **PARKnSHOP.com Online Mall** application income
 * View Income from Sales
   * Daily/Weekly/Monthly/Yearly
 
-* Register New Store
+* Register New Store [Done]
   * Wait Administrator Approve for activation
 
 * The Template of Mall
   * The Shop Owner Picked
 
-* Login
+* Login [Done]
   * Login/Logout
 
 ### Mall Customer
@@ -145,10 +145,10 @@ The **PARKnSHOP.com Online Mall** application income
 * Chat Online
   * Customers Chat with Shopper
 
-* Login
+* Login [Done]
   * Login/Logout
 
-* Register
+* Register [Done]
   * Name
   * Telephone
   * Address
