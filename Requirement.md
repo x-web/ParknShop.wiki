@@ -37,7 +37,7 @@ The **PARKnSHOP.com Online Mall** application income
 ## Project Scope
 
 ### Mall Guests
-* Search Project
+* Search Project [Done]
   * View Product Page
   * Search History
   * Conditional Search
@@ -60,14 +60,14 @@ The **PARKnSHOP.com Online Mall** application income
   * Blacklist Customer
   * Delete Customer
 
-* View Sales History
+* View Sales History [Done]
   * Filter by Condition
   * Daily/Weekly/Monthly/Yearly
 
 * Manage Commission [Done]
   * Modify Commission Rates
 
-* Manage Advertisement
+* Manage Advertisement [not complete]
   * 5 front billboards
   * Top 10 Stores of each kind
   * Auto-adverting
@@ -78,71 +78,78 @@ The **PARKnSHOP.com Online Mall** application income
 * Backup [Done]
   * Backup/Restore
 
-* Calculate PnP Income
-  * From Sales Commission(2%)
+* Calculate PnP Income [Done]
+  * From Sales Commission(2%) [changeable]
   * Daily/Weekly/Monthly/Yearly
 
 ### Mall Shop Owner
-* Add/Modify Shop Details
+* Add/Modify Shop Details [Done]
   * Shop contact
   * Email
   * Telephone
   * Address
 
-* Manage Order
-  * Processing Order
-  * Preparing for Shipment
-  * Shipped
-  * Complete
+* Manage Order [Done]
+  * Cart
+  * Submit
+  * Pay
+  * Shipping
+  * Confirm
+  * Done
 
-* View Sales History
+* View Sales History [Done]
   * Daily/Weekly/Monthly/Yearly
 
-* Manage Advertisement
-  * Homepage Shop List
-  * Homepage Product List
+* Manage Advertisement [Done]
+  * Homepage Hot Shop List (limit:2)
+  * Homepage Hot Product List (limit:4)
+  * Homepage Hot Brand List (limit:2)
+  * Homepage Hot Slide List (limit:3)
 
-* Manage Products
+* Manage Products [Done]
   * Add/Delete/Modify Products
   * Add/Delete/Modify Categories
-  * Shop Recommended
-  * Draft Edit Mode
+  * Shop Recommended [not complete]
+  * Draft Edit Mode [not compelte]
 
-* View Income from Sales
+* View Income from Sales [Done]
   * Daily/Weekly/Monthly/Yearly
 
 * Register New Store [Done]
   * Wait Administrator Approve for activation
 
-* The Template of Mall
+* The Template of Mall [not complete]
   * The Shop Owner Picked
 
 * Login [Done]
   * Login/Logout
 
 ### Mall Customer
-* Add Cart
+* Add Cart [Done]
   * Delete Product from Cart
   * Modify Product Quantity
   * Submit Order
 
-* Order Details
+* Order Details [Done]
   * Order Status
   * Order Infos
+  * Address
 
-* View Buy History
+* View Buy History [Done]
   * Filter by Condition
   * Daily/Weekly/Monthly/Yearly
 
-* Comment Product
+* Comment Product [Done]
   * Only Purchased
   * Show Product
   * Additional Comment
+  * Star Product and Order
 
-* Buy
-  * Pay(Interface to Bank System)
 
-* Chat Online
+* Buy [Done]
+  * Pay(Interface to Bank System) [just virtual envirment]
+
+* Chat Online [not complete]
   * Customers Chat with Shopper
 
 * Login [Done]
